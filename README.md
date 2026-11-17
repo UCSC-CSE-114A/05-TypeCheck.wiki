@@ -39,6 +39,7 @@ When you are ready to submit your assignment to the autograder, follow these ins
     python3 -m autograder.run.submit \
         INTEGRITY.md \
         src/Language/Nano/TypeCheck.hs \
+        src/Language/Nano/Eval.hs \
         --user <email> \
         --pass <password> \
         --course <course>
